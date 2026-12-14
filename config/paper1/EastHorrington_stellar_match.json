@@ -1,0 +1,88 @@
+{
+  "observer": {
+    "latitude_deg": 51.217176,
+    "longitude_deg": -2.60055
+  },
+  "capture_utc": "2018-06-26T22:59:35",
+  "utc_basis": "Confirmed TIFF local time; BST UTC+1 assumed from Europe/London, not EXIF offset",
+  "image_elevations_deg": [
+    58.191652981861594,
+    56.79308698071121,
+    53.0573002445041,
+    56.7947573389594,
+    43.68889092264745,
+    37.927177196713714
+  ],
+  "solutions": [
+    {
+      "sign": -1,
+      "offset_deg": -85.11478799019713,
+      "rms": 1.2749513038539544,
+      "identities": {
+        "P1": "Alcaid",
+        "P2": "Mizar",
+        "P3": "Alioth",
+        "P4": "Deneb",
+        "P5": "Arcturus",
+        "P6": "Caph"
+      },
+      "residuals_deg": [
+        0.2809913253329543,
+        0.24934771111972076,
+        0.2212766267892357,
+        1.9213133234444146,
+        1.1037319892442967,
+        2.157137459864568
+      ]
+    },
+    {
+      "sign": 1,
+      "offset_deg": -30.96999403702938,
+      "rms": 4.86304559884272,
+      "identities": {
+        "P1": "Thuban",
+        "P2": "Alcor",
+        "P3": "Alioth",
+        "P4": "Rasalhague",
+        "P5": "Polaris",
+        "P6": "Unukalhai"
+      },
+      "residuals_deg": [
+        4.791973409706888,
+        3.7412998521080874,
+        0.9927220935609387,
+        6.168508636195526,
+        7.003104871342031,
+        4.105541066283729
+      ]
+    },
+    {
+      "sign": 1,
+      "offset_deg": 144.3397059030558,
+      "rms": 7.1275978753349,
+      "identities": {
+        "P1": "Sheliak",
+        "P2": "Sulafat",
+        "P3": "Albereo",
+        "P4": "Kochab",
+        "P5": "Cebalrai",
+        "P6": "Caph"
+      },
+      "residuals_deg": [
+        7.301269249198494,
+        5.894541896541046,
+        1.6957887702711842,
+        6.254608668836313,
+        5.139325608037982,
+        12.18003510489223
+      ]
+    }
+  ],
+  "predicted_moon_pixel_xy": [
+    552.1543997170268,
+    717.9708627941645
+  ],
+  "moon_elevation_deg": 18.33368427015473,
+  "moon_azimuth_deg": 176.25549040028025,
+  "sun_elevation_deg": -13.706418937673265
+}

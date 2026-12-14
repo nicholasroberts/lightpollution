@@ -1,0 +1,84 @@
+{
+  "site": "EastHorrington",
+  "minimum_points": 2,
+  "initial_point_label": null,
+  "reference_path": "/run/media/bznwr/data/lightpollution/data/raw/skyimages/EastHorrington/OneDrive_7_12-11-2026_extracted/1.tif",
+  "reference_sha256": "fb5a436ce548c8d3c4656411e3ffce41848fcabed57d97b572d8c5359e669bbf",
+  "source_lock_path": "data/processed/spider_registration_locked_02/locked_site_references.json",
+  "source_lock_sha256": "cca52d36e2d09b6285a0c5405254cf8a87ba709db08d08cbfc372c40fcd29165",
+  "image_shape_yx": [
+    800,
+    1200
+  ],
+  "reference_center_xy_px": [
+    601.0470858218247,
+    395.8134069609491
+  ],
+  "rim_radius_px": 393.5730106261524,
+  "coordinate_convention": "Original reference pixels; x right, y down; no rotation or resampling",
+  "status": "Picked candidates only; capture date and celestial identities pending",
+  "display_source": "Legacy rendered RGB TIFF green component; normalized log stretch for picking only",
+  "radiometry_status": "legacy_RGB_processing_unverified_not_linear_RAW",
+  "timestamp_candidate": "2018:06:26 23:59:35",
+  "timestamp_status": "Investigator confirmed local capture date 2018-06-26; BST UTC+1 assumed, no EXIF offset",
+  "picker_script_sha256": "ebbd7b792dca76885d6361bd696132ea28ad0283588e5cc77e30c4f69de50348",
+  "points": [
+    {
+      "label": "P1",
+      "pixel_xy": [
+        750.2793296089385,
+        364.2981843575419
+      ],
+      "identity_status": "user-selected point; astronomical identity unverified"
+    },
+    {
+      "label": "P2",
+      "pixel_xy": [
+        746.927374301676,
+        332.4546089385475
+      ],
+      "identity_status": "user-selected point; astronomical identity unverified"
+    },
+    {
+      "label": "P3",
+      "pixel_xy": [
+        756.9832402234637,
+        313.46019553072625
+      ],
+      "identity_status": "user-selected point; astronomical identity unverified"
+    },
+    {
+      "label": "P4",
+      "pixel_xy": [
+        449.16201117318434,
+        348.65572625698326
+      ],
+      "identity_status": "user-selected point; astronomical identity unverified"
+    },
+    {
+      "label": "P5",
+      "pixel_xy": [
+        789.3854748603352,
+        507.3149441340782
+      ],
+      "identity_status": "user-selected point; astronomical identity unverified"
+    },
+    {
+      "label": "P6",
+      "pixel_xy": [
+        472.0670391061453,
+        188.32053072625698
+      ],
+      "identity_status": "user-selected point; astronomical identity unverified"
+    }
+  ],
+  "star_identities": {
+    "P1": "Alcaid",
+    "P2": "Mizar",
+    "P3": "Alioth",
+    "P4": "Deneb",
+    "P5": "Arcturus",
+    "P6": "Caph"
+  },
+  "identity_method": "Six-star catalogue match; fixed saved centre/radius; both parities; no polarization information"
+}
