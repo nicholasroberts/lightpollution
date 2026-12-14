@@ -1,0 +1,9 @@
+# Wells reference review and provisional picker geometry
+
+Reference uploaded 14 December 2026 matches manifest output SHA256 278e70fe844eb725e87d314418b9b19fd49de42e4600a4b2e01b339dc68eabe3. Prepared black-subtracted linear camera green, shape 1332 x 2000; twelve frames, all 14.9s, three complete quartets. Capture reference 2019-05-21 00:31:23 local, explicit inventory offset +01:00 -> 2019-05-20T23:31:23 UTC. Native Bayer reference saturation fraction approximately 2.08%; image shows extensive bright building/light saturation, not a sky-specific saturation estimate.
+
+Wells cathedral visible. No confident observed Moon identified. Use original image stellar points to independently establish orientation. A provisional circle initializer derived solely from this image has centre (996.0876,665.5694), radius 632.4195px. Radial log-intensity negative-gradient samples, 720 bearings and robust soft-L1 circle, approximately 4.94px median absolute residual; buildings/glare affect boundary gradients. This is a provisional rim initializer, not an angular calibration or accepted north reference. Check stellar elevations before finalizing. No other site's geometry or geographic coordinates substituted.
+
+Run python src/prepare_paper1_wells_star_picker.py; open data/processed/paper1_wells_reference_picker_01/stars/pick_stars.html. Select 4–7 separated stars and Moon only if confidently identifiable, then return coordinate JSON and marked image. Picker lock is reference-only and must not be represented as registered Stokes. Wells exact observer coordinates remain to be established before ephemeris fitting.
+
+Validation: inspected original TIFF and checksum; verified manifest; computed provisional rim on uploaded image; helper syntax compiled. Full twelve-frame registration not run here.
