@@ -1,0 +1,91 @@
+{
+  "site": "Wells",
+  "minimum_points": 2,
+  "initial_point_label": null,
+  "raw_reference_path": null,
+  "raw_metadata": null,
+  "reference_path": "data/processed/paper1_wells_linear_green_01/1.tif",
+  "reference_sha256": "278e70fe844eb725e87d314418b9b19fd49de42e4600a4b2e01b339dc68eabe3",
+  "source_lock_path": "data/processed/paper1_wells_reference_picker_01/reference_picker_lock.json",
+  "source_lock_sha256": "7bcb4616425e6816f4ae6097238967cbab722dfd5d917aadcd6c173c6f96d677",
+  "image_shape_yx": [
+    1332,
+    2000
+  ],
+  "reference_center_xy_px": [
+    996.08762735,
+    665.56938539
+  ],
+  "rim_radius_px": 632.41953644,
+  "coordinate_convention": "Original reference pixels; x right, y down; no rotation or resampling",
+  "status": "Picked point candidates only; no celestial orientation inferred",
+  "picker_script_sha256": "891bc40684dbc79010ff0f15c38c42f3067da9e5a26a985f8931a5ba24d71819",
+  "points": [
+    {
+      "label": "P1",
+      "pixel_xy": [
+        856.1320754716982,
+        425.0460091298935
+      ],
+      "identity_status": "user-selected point; astronomical identity unverified"
+    },
+    {
+      "label": "P2",
+      "pixel_xy": [
+        859.433962264151,
+        894.3876054779361
+      ],
+      "identity_status": "user-selected point; astronomical identity unverified"
+    },
+    {
+      "label": "P3",
+      "pixel_xy": [
+        1063.2075471698113,
+        766.0851791395767
+      ],
+      "identity_status": "user-selected point; astronomical identity unverified"
+    },
+    {
+      "label": "P4",
+      "pixel_xy": [
+        1112.7358490566037,
+        747.2171752662886
+      ],
+      "identity_status": "user-selected point; astronomical identity unverified"
+    },
+    {
+      "label": "P5",
+      "pixel_xy": [
+        1145.2830188679245,
+        758.5379775902614
+      ],
+      "identity_status": "user-selected point; astronomical identity unverified"
+    },
+    {
+      "label": "P6",
+      "pixel_xy": [
+        1265.0943396226414,
+        744.3869746852953
+      ],
+      "identity_status": "user-selected point; astronomical identity unverified"
+    },
+    {
+      "label": "P7",
+      "pixel_xy": [
+        1263.2075471698113,
+        509.9520265596901
+      ],
+      "identity_status": "user-selected point; astronomical identity unverified"
+    }
+  ],
+  "star_identities": {
+    "P1": "Vega",
+    "P2": "Arcturus",
+    "P3": "Alcaid",
+    "P4": "Mizar",
+    "P5": "Alioth",
+    "P6": "Dubhe",
+    "P7": "Polaris"
+  },
+  "identity_method": "Seven-star catalogue match; fixed provisional centre/radius; compare both parities; no polarization"
+}

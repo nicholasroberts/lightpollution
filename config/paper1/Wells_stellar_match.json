@@ -1,0 +1,95 @@
+{
+  "observer": {
+    "latitude_deg": 51.2103,
+    "longitude_deg": -2.6435,
+    "status": "Approximate cathedral landmark proxy; exact camera position not surveyed",
+    "source": "https://latitude.to/articles-by-country/gb/united-kingdom/5832/wells-cathedral"
+  },
+  "capture_utc": "2019-05-20T23:31:23",
+  "image_elevations_deg": [
+    53.74377287481971,
+    55.32574745462144,
+    74.46661409261658,
+    71.67917820800372,
+    67.32927493075363,
+    53.46906405907623,
+    49.556698099708754
+  ],
+  "solutions": [
+    {
+      "sign": -1,
+      "offset_deg": -32.034527549307306,
+      "rms": 1.6295880661217805,
+      "identities": {
+        "P1": "Vega",
+        "P2": "Arcturus",
+        "P3": "Alcaid",
+        "P4": "Mizar",
+        "P5": "Alioth",
+        "P6": "Dubhe",
+        "P7": "Polaris"
+      },
+      "residuals_deg": [
+        1.108962269978482,
+        1.4465434765093999,
+        1.759303480037492,
+        1.590778424630497,
+        1.7121889839725244,
+        2.0553413248743815,
+        1.576347582655164
+      ]
+    },
+    {
+      "sign": -1,
+      "offset_deg": -33.295537295634276,
+      "rms": 3.231442092785818,
+      "identities": {
+        "P1": "Vega",
+        "P2": "Arcturus",
+        "P3": "Alcaid",
+        "P4": "Mizar",
+        "P5": "Alioth",
+        "P6": "Merak",
+        "P7": "Polaris"
+      },
+      "residuals_deg": [
+        4.364766012428331,
+        2.242638629693113,
+        2.0705766590402934,
+        2.4876157734878275,
+        2.9752316428490184,
+        1.389219208474186,
+        5.268535123853971
+      ]
+    },
+    {
+      "sign": 1,
+      "offset_deg": -94.97998803366434,
+      "rms": 7.608480607394748,
+      "identities": {
+        "P1": "Rasalgethi",
+        "P2": "Alfirk",
+        "P3": "Thuban",
+        "P4": "Mizar",
+        "P5": "Alioth",
+        "P6": "Phecda",
+        "P7": "Vindemiatrix"
+      },
+      "residuals_deg": [
+        9.984604692865814,
+        9.264538393034803,
+        2.8929183176788458,
+        2.597513479025899,
+        1.7158171677441219,
+        9.740742189489149,
+        10.332313290894612
+      ]
+    }
+  ],
+  "predicted_moon_pixel_xy": [
+    419.93522281290075,
+    641.426095920435
+  ],
+  "moon_elevation_deg": 9.704635862398536,
+  "moon_azimuth_deg": 145.56593415741722
+}

@@ -1,0 +1,9 @@
+# Wells stellar identification and first RAW registration
+
+Seven uploaded points identify P1 Vega, P2 Arcturus, P3 Alcaid, P4 Mizar, P5 Alioth, P6 Dubhe, P7 Polaris. Fixed provisional geometry from this Wells reference: centre (996.08762735,665.56938539), rim radius 632.41953644 px. At 2019-05-20T23:31:23 UTC the reversed-parity circular-mean orientation has RMS 1.629588 deg, offset -32.034528 deg. Residuals 1.108962,1.446543,1.759303,1.590778,1.712189,2.055341,1.576348 deg. Best alternative (Merak replacing Dubhe) 3.231442 deg; best opposite parity assignment 7.608481 deg. All seven used, no independent held-out star; RMS is not a confidence interval. No polarization information used.
+
+Observer approximation: cathedral landmark 51.2103,-2.6435 (https://latitude.to/articles-by-country/gb/united-kingdom/5832/wells-cathedral), not surveyed camera position. The camera is outside the cathedral; retain approximate location explicitly. This is sufficient for initial stellar identification, not a claim of exact survey coordinates. Predicted Moon geometric elevation 9.704636 deg, azimuth145.565934 deg, pixel (419.935223,641.426096), coinciding with bright left-edge source in the uploaded marked image. Source remains star-predicted, not an independently confirmed Moon pick.
+
+Run python src/register_paper1_wells_raw.py. It checks uploaded source lock/reference and manifest hashes, uses Wells geometry directly without any legacy rotation report or borrowed site geometry, fits all twelve frames to 1.tif via static outer-field features and the existing per-frame fisheye model, and writes red/cyan overlay plus quality summary. Existing numerical acceptance (3px inlier,2px median) retained. No Stokes reconstruction until visual review.
+
+Validation: catalogue identification calculated locally using PyEphem with pressure zero; registration runner syntax compiled. Eleven moving frame TIFFs are on EcoVis only, so full registration has not been run here.
