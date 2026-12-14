@@ -1,0 +1,110 @@
+{
+  "site": "Ounsdale",
+  "reference_path": "data/processed/spider_linear_green_all_sites_01/Ounsdale/1.tif",
+  "reference_sha256": "410a45b00051c271d705d3770913de111d484ae098978d0d5bde586f02b92b19",
+  "source_lock_path": "data/processed/spider_registration_green_retry_02/runs/Ounsdale/locked_site_references.json",
+  "source_lock_sha256": "5f83f58d713bfb797cd2a8592936defafbaf454bcd1115d694f3292300a55a11",
+  "image_shape_yx": [
+    1332,
+    2000
+  ],
+  "reference_center_xy_px": [
+    1001.7451430363744,
+    659.0293225899803
+  ],
+  "rim_radius_px": 655.544999673502,
+  "coordinate_convention": "Original reference pixels; x right, y down; no rotation or resampling",
+  "status": "Picked point candidates only; no celestial orientation inferred",
+  "picker_script_sha256": "b4569aafb31e0bee905424d98d29ada34a218fd66d20c77551ed3720c445620e",
+  "regions_xy": [
+    [
+      [
+        369.3333333333333,
+        670.7916666666666
+      ],
+      [
+        517.3333333333334,
+        669.4583333333334
+      ],
+      [
+        524,
+        694.7916666666666
+      ],
+      [
+        366.6666666666667,
+        708.125
+      ],
+      [
+        365.3333333333333,
+        672.125
+      ]
+    ],
+    [
+      [
+        1401.3333333333333,
+        1085.4583333333333
+      ],
+      [
+        1428,
+        1110.7916666666667
+      ],
+      [
+        1445.3333333333333,
+        1085.4583333333333
+      ],
+      [
+        1421.3333333333333,
+        1066.7916666666667
+      ],
+      [
+        1401.3333333333333,
+        1085.4583333333333
+      ]
+    ],
+    [
+      [
+        504,
+        252.125
+      ],
+      [
+        534.6666666666666,
+        276.125
+      ],
+      [
+        554.6666666666666,
+        264.125
+      ],
+      [
+        520,
+        230.79166666666666
+      ],
+      [
+        502.6666666666667,
+        253.45833333333334
+      ]
+    ],
+    [
+      [
+        821.3333333333334,
+        1213.4583333333333
+      ],
+      [
+        801.3333333333334,
+        1273.4583333333333
+      ],
+      [
+        829.3333333333334,
+        1284.125
+      ],
+      [
+        854.6666666666666,
+        1222.7916666666667
+      ],
+      [
+        817.3333333333334,
+        1209.4583333333333
+      ]
+    ]
+  ],
+  "purpose": "Investigator-selected stationary reference landmark regions; celestial sources excluded where possible"
+}
