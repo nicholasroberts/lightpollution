@@ -1,0 +1,91 @@
+{
+  "site": "Ounsdale",
+  "minimum_points": 2,
+  "initial_point_label": null,
+  "raw_reference_path": null,
+  "raw_metadata": null,
+  "reference_path": "data/processed/spider_linear_green_all_sites_01/Ounsdale/1.tif",
+  "reference_sha256": "410a45b00051c271d705d3770913de111d484ae098978d0d5bde586f02b92b19",
+  "source_lock_path": "data/processed/paper1_ounsdale_static_regions_01/locked_site_references.json",
+  "source_lock_sha256": "70187d8abcb02755ce1a61c6abaced030103b9768d97c9d0dc5a9f44eda61b52",
+  "image_shape_yx": [
+    1332,
+    2000
+  ],
+  "reference_center_xy_px": [
+    1001.7451430363744,
+    659.0293225899803
+  ],
+  "rim_radius_px": 655.544999673502,
+  "coordinate_convention": "Original reference pixels; x right, y down; no rotation or resampling",
+  "status": "Picked point candidates only; no celestial orientation inferred",
+  "picker_script_sha256": "891bc40684dbc79010ff0f15c38c42f3067da9e5a26a985f8931a5ba24d71819",
+  "points": [
+    {
+      "label": "p1",
+      "pixel_xy": [
+        552.3148148148148,
+        557.9158334917316
+      ],
+      "identity_status": "user-selected point; astronomical identity unverified"
+    },
+    {
+      "label": "P2",
+      "pixel_xy": [
+        1054.1666666666667,
+        1147.7328264588482
+      ],
+      "identity_status": "user-selected point; astronomical identity unverified"
+    },
+    {
+      "label": "P3",
+      "pixel_xy": [
+        1315.2777777777778,
+        736.1572324653108
+      ],
+      "identity_status": "user-selected point; astronomical identity unverified"
+    },
+    {
+      "label": "P4",
+      "pixel_xy": [
+        809.2592592592592,
+        172.72922583973715
+      ],
+      "identity_status": "user-selected point; astronomical identity unverified"
+    },
+    {
+      "label": "P5",
+      "pixel_xy": [
+        1005.5555555555555,
+        731.990550411383
+      ],
+      "identity_status": "user-selected point; astronomical identity unverified"
+    },
+    {
+      "label": "P6",
+      "pixel_xy": [
+        1026.851851851852,
+        757.4536074076085
+      ],
+      "identity_status": "user-selected point; astronomical identity unverified"
+    },
+    {
+      "label": "P7",
+      "pixel_xy": [
+        1078.2407407407406,
+        769.953653569392
+      ],
+      "identity_status": "user-selected point; astronomical identity unverified"
+    }
+  ],
+  "star_identities": {
+    "p1": "Capella",
+    "P2": "Vega",
+    "P3": "Arcturus",
+    "P4": "Procyon",
+    "P5": "Alioth",
+    "P6": "Mizar",
+    "P7": "Alcaid"
+  },
+  "identity_method": "Seven-star catalogue match at existing capture UTC; fixed centre/radius; both parities; no polarization"
+}
