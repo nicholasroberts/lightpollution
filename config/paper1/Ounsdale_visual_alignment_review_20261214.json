@@ -1,0 +1,27 @@
+{
+  "site": "Ounsdale",
+  "date": "2026-12-14",
+  "source_lock_path": "data/processed/paper1_ounsdale_static_regions_01/locked_site_references.json",
+  "visual_alignment_status": "investigator_accepted",
+  "accepted_exposures": [
+    "1.tif",
+    "2.tif",
+    "3.tif",
+    "4.tif",
+    "5.tif",
+    "6.tif",
+    "7.tif",
+    "8.tif",
+    "9.tif",
+    "10.tif",
+    "11.tif",
+    "12.tif"
+  ],
+  "numerical_warnings_retained": [
+    "7.tif",
+    "10.tif"
+  ],
+  "investigator_statement": "yes retain these - the fits visually loook good",
+  "scope": "Retain fitted registration transforms; do not relabel numerical failures PASS. Celestial orientation remains unresolved until independent Moon/star identification.",
+  "registration_refitted": false
+}
