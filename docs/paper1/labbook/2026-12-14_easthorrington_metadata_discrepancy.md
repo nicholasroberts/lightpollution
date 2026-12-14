@@ -1,0 +1,7 @@
+# East Horrington source inspection received
+
+Uploaded EastHorrington_legacy_source_review.json: both locked_01 and locked_02 have checksum-valid locks, all twelve transforms numerically passing and checksum-valid legacy Stokes. Source TIFF checksums pass. Rendered RGB TIFFs 1200x800 NikonD850, all80s, ISO4000, f/8. DateTimeOriginal reference2018-06-26 23:59:35; final2018-06-27 00:19:55. DateTime June29 records later processing and must not replace capture date. Existing verified-site table says2019-05-21, a discrepancy requiring investigator reconciliation. No UTC offset present in inspected TIFF metadata; do not silently assign UTC. RAW filename clues empty and no matching RAW files found in scan.
+
+Prepare a date-independent, display-only star picker with python src/prepare_paper1_easthorrington_legacy_picker.py. It verifies the inspected locked_02 checksum, original reference hash and dimensions, then displays original RGB green component with normalized log stretch. This is suitable for positional picking only, not a conversion to linear camera green. It retains geometry, original coordinate system and unverified-radiometry labels. Existing registration and Stokes not modified. Source capture date and image/site identity pending investigator response; independent ephemeris work waits for reconciliation.
+
+Validation: source report read; helper syntax compiled. Requires original RGB TIFF on EcoVis to generate picker.
