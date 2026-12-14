@@ -1,0 +1,65 @@
+{
+  "site": "Waitrose",
+  "minimum_points": 2,
+  "initial_point_label": null,
+  "raw_reference_path": null,
+  "raw_metadata": null,
+  "reference_path": "data/processed/spider_linear_green_all_sites_01/Waitrose/1.tif",
+  "reference_sha256": "8035ce122ebfe573e5697155e9b6a86c2a1b21036fb444bbdaf99cf36437b6af",
+  "source_lock_path": "data/processed/spider_registration_green_all_sites_01/runs/Waitrose/locked_site_references.json",
+  "source_lock_sha256": "7733508caac0c82575bff26ff6ce865915935f868db0f705768cc1bbcf4e8701",
+  "image_shape_yx": [
+    1332,
+    2000
+  ],
+  "reference_center_xy_px": [
+    1001.7451430363744,
+    659.0293225899803
+  ],
+  "rim_radius_px": 655.544999673502,
+  "coordinate_convention": "Original reference pixels; x right, y down; no rotation or resampling",
+  "status": "Picked point candidates only; no celestial orientation inferred",
+  "picker_script_sha256": "891bc40684dbc79010ff0f15c38c42f3067da9e5a26a985f8931a5ba24d71819",
+  "points": [
+    {
+      "label": "P1",
+      "pixel_xy": [
+        559.7883597883598,
+        545.025583733661
+      ],
+      "identity_status": "user-selected point; astronomical identity unverified"
+    },
+    {
+      "label": "P2",
+      "pixel_xy": [
+        1320.6349206349207,
+        741.85186012736
+      ],
+      "identity_status": "user-selected point; astronomical identity unverified"
+    },
+    {
+      "label": "p3",
+      "pixel_xy": [
+        1012.1693121693122,
+        726.507876214948
+      ],
+      "identity_status": "user-selected point; astronomical identity unverified"
+    },
+    {
+      "label": "p4",
+      "pixel_xy": [
+        1033.3333333333333,
+        754.5503295721148
+      ],
+      "identity_status": "user-selected point; astronomical identity unverified"
+    },
+    {
+      "label": "p5",
+      "pixel_xy": [
+        1083.068783068783,
+        768.3070048039325
+      ],
+      "identity_status": "user-selected point; astronomical identity unverified"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "site": "southhorrington",
+  "minimum_points": 2,
+  "initial_point_label": null,
+  "raw_reference_path": null,
+  "raw_metadata": null,
+  "reference_path": "data/processed/spider_linear_green_all_sites_01/southhorrington/1.tif",
+  "reference_sha256": "e38dc0a0262657c14305bff65a88ef32559afe5c9c1766c08631c44c5e9bda2b",
+  "source_lock_path": "data/processed/spider_registration_green_all_sites_01/runs/southhorrington/locked_site_references.json",
+  "source_lock_sha256": "1be6aae20511c50351d1e70b342e5f0325f37bbd49f339fc7821a131d466a589",
+  "image_shape_yx": [
+    1332,
+    2000
+  ],
+  "reference_center_xy_px": [
+    1001.7451430363744,
+    659.0293225899803
+  ],
+  "rim_radius_px": 655.544999673502,
+  "coordinate_convention": "Original reference pixels; x right, y down; no rotation or resampling",
+  "status": "Picked point candidates only; no celestial orientation inferred",
+  "picker_script_sha256": "891bc40684dbc79010ff0f15c38c42f3067da9e5a26a985f8931a5ba24d71819",
+  "points": [
+    {
+      "label": "P1",
+      "pixel_xy": [
+        849.4186046511628,
+        874.4764502884891
+      ],
+      "identity_status": "user-selected point; astronomical identity unverified"
+    },
+    {
+      "label": "P2",
+      "pixel_xy": [
+        830.2325581395348,
+        403.5444191343964
+      ],
+      "identity_status": "user-selected point; astronomical identity unverified"
+    },
+    {
+      "label": "P3",
+      "pixel_xy": [
+        1045.9302325581396,
+        735.5224312195654
+      ],
+      "identity_status": "user-selected point; astronomical identity unverified"
+    },
+    {
+      "label": "P4",
+      "pixel_xy": [
+        1095.3488372093022,
+        716.9177090011322
+      ],
+      "identity_status": "user-selected point; astronomical identity unverified"
+    },
+    {
+      "label": "P5",
+      "pixel_xy": [
+        1127.906976744186,
+        727.9642628183269
+      ],
+      "identity_status": "user-selected point; astronomical identity unverified"
+    },
+    {
+      "label": "P6",
+      "pixel_xy": [
+        765.6976744186046,
+        1094.8261290630585
+      ],
+      "identity_status": "user-selected point; astronomical identity unverified"
+    }
+  ]
+}

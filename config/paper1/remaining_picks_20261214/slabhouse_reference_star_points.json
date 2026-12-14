@@ -1,0 +1,81 @@
+{
+  "site": "slabhouse",
+  "minimum_points": 1,
+  "initial_point_label": "Moon",
+  "raw_reference_path": null,
+  "raw_metadata": null,
+  "reference_path": "data/processed/spider_linear_green_all_sites_01/slabhouse/1.tif",
+  "reference_sha256": "6ddaf7d7740d2dc8a08ef0923bb79b31f820dfacd253ed8bd3f2cd1aa4726fc9",
+  "source_lock_path": "data/processed/spider_registration_green_retry_02/runs/slabhouse/locked_site_references.json",
+  "source_lock_sha256": "fe4ded27122ca4f2d25b631a9c0efdec5accc9dc132c1c16156589f714b50a73",
+  "image_shape_yx": [
+    1332,
+    2000
+  ],
+  "reference_center_xy_px": [
+    1001.7451430363744,
+    659.0293225899803
+  ],
+  "rim_radius_px": 655.544999673502,
+  "coordinate_convention": "Original reference pixels; x right, y down; no rotation or resampling",
+  "status": "Picked point candidates only; no celestial orientation inferred",
+  "picker_script_sha256": "891bc40684dbc79010ff0f15c38c42f3067da9e5a26a985f8931a5ba24d71819",
+  "points": [
+    {
+      "label": "Moon",
+      "pixel_xy": [
+        1572,
+        601.4583333333334
+      ],
+      "identity_status": "user-selected point; astronomical identity unverified"
+    },
+    {
+      "label": "P1",
+      "pixel_xy": [
+        1098.2456140350878,
+        407.0725918202148
+      ],
+      "identity_status": "user-selected point; astronomical identity unverified"
+    },
+    {
+      "label": "P2",
+      "pixel_xy": [
+        1166.0818713450292,
+        870.8155363782294
+      ],
+      "identity_status": "user-selected point; astronomical identity unverified"
+    },
+    {
+      "label": "P3",
+      "pixel_xy": [
+        1069.5906432748538,
+        1035.7279075829708
+      ],
+      "identity_status": "user-selected point; astronomical identity unverified"
+    },
+    {
+      "label": "P4",
+      "pixel_xy": [
+        831.25,
+        580.3065568562282
+      ],
+      "identity_status": "user-selected point; astronomical identity unverified"
+    },
+    {
+      "label": "P5",
+      "pixel_xy": [
+        865.625,
+        586.5565629658594
+      ],
+      "identity_status": "user-selected point; astronomical identity unverified"
+    },
+    {
+      "label": "P6",
+      "pixel_xy": [
+        913.5416666666666,
+        562.598206212273
+      ],
+      "identity_status": "user-selected point; astronomical identity unverified"
+    }
+  ]
+}
