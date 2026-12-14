@@ -34,9 +34,10 @@ def forward(points,mapping):
         np.array(mapping['target_projection_center_xy_px']),mapping['radius_px'])
 
 
-def fit_correspondences(source,target,center,radius,validation_cutoff_px=3.,validation_median_limit_px=2.):
+def fit_correspondences(source,target,center,radius,validation_cutoff_px=3.,validation_median_limit_px=2.,heldout_mask=None):
     source=np.asarray(source);target=np.asarray(target);center=np.asarray(center)
-    held=np.arange(len(source))%4==0
+    held=np.arange(len(source))%4==0 if heldout_mask is None else np.asarray(heldout_mask,dtype=bool)
+    if held.shape!=(len(source),):raise ValueError('Held-out mask shape differs from correspondences')
     s=source[~held];t=target[~held]
     if len(s)<8 or held.sum()<4:raise ValueError('Insufficient train/held-out correspondences')
     sr=rays(s,center,radius);tr=rays(t,center,radius)
