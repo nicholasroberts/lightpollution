@@ -1,7 +1,7 @@
 sigg_index,source_filename,site_id,location,latitude,longitude,field_date,field_year,date_source,prc_sigg,original_multiyear_monthly_radiance_mean,original_multiyear_monthly_radiance_sd,n_valid_months,match_notes
 1,ChurchHill.csv,s07,"Church Hill, Wolverhampton",52.555609,-2.156873,2019-04-20,2019,Table S1,0.274,13.6004166667,2.31586292757,48,confirmed
 2,Cottage.csv,s14,"Borrby Strandbad, Sweden",55.426041,14.231644,2018-08-21,2018,User corrected September typo to August on 2026-11-12,0.439,0.36380952381,0.164657106843,42,matched by near-identical original radiance; cottage alias not independently confirmed
-3,EastHorrington.csv,s13,"East Horrington, UK",51.217176,-2.600550,2019-05-21,2019,Table S1,0.419,0.502291666667,0.159350270992,48,confirmed
+3,EastHorrington.csv,s13,"East Horrington, UK",51.217176,-2.600550,2018-06-26,2018,TIFF DateTimeOriginal + investigator confirmation 2026-12-14,0.419,0.502291666667,0.159350270992,48,capture date corrected from 2019-05-21; current TIFF sequence crosses midnight
 4,Gavarnie.csv,s12,"Gavarnie, France",42.742301,-0.017742,2018-09-27,2018,Table S1,0.47,0.5621875,0.51264167612,64,confirmed
 5,minifactory.csv,s05,"MINI Plant Oxford, UK",51.736334,-1.192975,2019-05-14,2019,Table S1,0.165,25.1982692308,10.3223024717,52,confirmed
 6,museum.csv,s15,"Museum, Oxford",51.758527,-1.256267,2019-05-14,2019,User confirmed Oxford same-night campaign,0.193,37.8711538462,7.93554961311,52,confirmed 2019-05-14 same night as other Oxford sites
