@@ -26,7 +26,7 @@ def run(a):
     with (a.output/'Wells_raw_inventory.csv').open('w',newline='') as f:
         w=csv.writer(f);w.writerow(['order','file','local_time','UTC_offset','exposure_seconds','ISO','f_number'])
         for r in records:
-            m=r['metadata'];w.writerow([r['chronological_order'],Path(r['path']).name]+[m[k] for k in keys[:6]])
+            m=r['metadata'];w.writerow([r['chronological_order'],Path(r['path']).name]+[m[k] for k in keys[:5]])
     if records:
         # Embedded preview is for identity/geometry planning only, never polarimetry.
         import rawpy
