@@ -127,7 +127,7 @@ def make_review(output,rows):
                 if digest(path)!=ref['sha256']:raise ValueError('Reference TIFF checksum changed')
                 image=tifffile.imread(path);finite=image[np.isfinite(image)]
                 lo,hi=np.percentile(finite,[5,99.9])
-                display=np.log1p(100*np.clip((image-lo)/max(hi-lo,1e-12),0,1))
+                display=np.log1p(100*np.clip((image-lo)/max(hi-lo,1e-12),0,1))/np.log(101)
                 ax.imshow(display,cmap='gray')
                 moon=c.get('moon_pixel_xy')
                 if moon is not None:ax.plot(*moon,'r+',ms=12)
