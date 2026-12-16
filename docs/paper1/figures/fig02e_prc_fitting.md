@@ -1,5 +1,7 @@
 # Figure 2E PRC-objective fitting — investigator revision
 
+> Superseded for the paper figure on 16 December 2026. The investigator confirmed spatial fitting once in2B/C and forward PRC calculation with the identical amounts in2E. This v02 PRC-only refit is retained as exploratory provenance; it is not the selected Figure2 method. See fig02_confirmed_method.json.
+
 16December2026 investigator requested fitting the curves after reviewing predictions at fixed2B/C amounts. This supersedes the earlier no-PRC-refit instruction for2E only. Preserve2E v01 and2B/C existingDoLP fits. New2E v02 fits independent nonnegative HPS/LED band-energy amounts to measured camera-green proxyPRC under the510nm spider model. Natural mixture, separation, spectra, support, absorbances and geometry fixed. No atmospheric depolarization or sky-pattern refit.
 
 Run `python src/fit_paper1_fig02e.py`; defaults data/processed/paper1_fig02_jones_01 source, data/processed/paper1_fig02e_prc_fit_01 numerical output, figures/paper1/fig02e/v02 archive. Existing plot_paper1_fig02e.load_site performs source/checksum/component/spectral-weight validation. Each lamp has its own scipy least_squares call minimizing equal-angle mean squared absolutePRC residual over0–180deg relative to own peak. Uses spatially integratedI/Q/U before log contrast. Target camera-green proxy retained explicitly; no claim of measured retinal spectrum.

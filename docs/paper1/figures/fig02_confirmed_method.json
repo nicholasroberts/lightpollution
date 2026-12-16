@@ -1,0 +1,21 @@
+{
+  "figure": "Paper1 Figure2",
+  "status": "investigator_confirmed_method",
+  "date": "2026-12-16",
+  "instruction": "Fit the spatial patterns once in2B/C; calculate their PRC in2E using those same light amounts.",
+  "selected": {
+    "fig02b": "figures/paper1/fig02b/v04",
+    "fig02c": "figures/paper1/fig02c/v04",
+    "fig02d": "figures/paper1/fig02d/v01",
+    "fig02e": "figures/paper1/fig02e/v01"
+  },
+  "PRC_runner": "src/plot_paper1_fig02e.py",
+  "additional_PRC_fit": false,
+  "exploratory_not_selected": {
+    "directory": "figures/paper1/fig02e/v02",
+    "script": "src/fit_paper1_fig02e.py",
+    "reason": "Different integrated-PRC objective; inferred amounts do not preserve spatial DoLP fits."
+  },
+  "preservation": "Keep earlier artifacts; no overwrite or deletion.",
+  "lamp_amount_source": "Existing Jones2B/C lamp_DoLP_fit.json, exact unchanged amounts"
+}

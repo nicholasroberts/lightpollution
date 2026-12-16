@@ -1,5 +1,7 @@
 # Figure 2E — PRC at the DoLP-fitted lamp amounts
 
+Confirmed again by investigator on 16 December 2026: this forward calculation using the2B/C spatial-fit amounts is the selected main Figure2E method. The separatePRC-only refit v02 is exploratory and does not replace it.
+
 16December2026. Continues2A–D: no new PRC fitting. Uses Cottage/museum saved Jones Figure2B/C runs under data/processed/paper1_fig02_jones_01. Model natural mixture and shared separation locked; pmax1; no extra atmospheric depolarization. HPS andLED physical band amounts retained exactly from2B/C.
 
 Run `python src/plot_paper1_fig02e.py`. Default numerical output data/processed/paper1_fig02e_prc_01; figure archive figures/paper1/fig02e/v01 (PNG/PDF/SVG, per-site heading curves, full report and numerical summary). Fresh directories required.
