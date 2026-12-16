@@ -1,5 +1,10 @@
 # Figure 2 — spectral ALAN addition to the accepted natural patterns
 
+## Figure 2E objective revised — 16 December 2026
+
+The investigator requested direct PRC curve fitting after reviewing the fixed-amount prediction. New 2E v02 independently fits HPS and LED amounts to measured camera-green proxy PRC with the fixed spider-response model. This supersedes the no-second-fit instruction for 2E below. Preserve 2B/C DoLP-fitted amounts and 2E v01 as earlier results; new PRC amounts are explicitly separate. Run `python src/fit_paper1_fig02e.py`. See [PRC-fit revision](fig02e_prc_fitting.md) for objective, limits and validation.
+
+
 ## Jones spectra adopted for production — 27 November 2026
 
 The investigator accepted the Jones comparison and requested production figures.
